@@ -1,5 +1,6 @@
 
-## Zwanski Bot
+
+## Welcome to Zwanski Bot
 
 Zwanski Bot is a chatbot that interacts with users and provides various services, such as:
 
@@ -11,11 +12,22 @@ Zwanski Bot is a chatbot that interacts with users and provides various services
 
 Zwanski Bot is powered by artificial intelligence and natural language processing, which enables it to understand and respond to user requests in a natural and friendly way. Zwanski Bot can also learn from user feedback and preferences, and personalize its services accordingly.
 
-Here are some screenshots of Zwanski Bot in action:
+## Meet the team behind Zwanski Bot
 
-![Zwanski Bot booking a flight](https://i.imgur.com/flight.png)
-![Zwanski Bot ordering pizza](https://i.imgur.com/pizza.png)
-![Zwanski Bot playing trivia](https://i.imgur.com/trivia.png)
+Zwanski Bot is created and maintained by a team of passionate developers, designers, and marketers who share a common vision of making the world a better place with chatbots. Here are some of the team members:
+
+- **Zwanski Mohamed** - Founder and CEO of Zwanski Bot. He is the mastermind behind the idea and the vision of Zwanski Bot. He is also responsible for the overall strategy, business development, and partnerships of Zwanski Bot.
+- **Amina Benali** - Co-founder and CTO of Zwanski Bot. She is the lead developer and architect of Zwanski Bot. She oversees the technical aspects of Zwanski Bot, such as the AI engine, the NLP system, and the integration with various platforms and services.
+- **Karim Amari** - Co-founder and CMO of Zwanski Bot. He is the head of marketing and communication of Zwanski Bot. He manages the branding, promotion, and outreach of Zwanski Bot. He also handles the user feedback and community engagement of Zwanski Bot.
+- **Sofia Belhadj** - Co-founder and CDO of Zwanski Bot. She is the chief designer and creative director of Zwanski Bot. She designs the user interface, the user experience, and the visual identity of Zwanski Bot. She also creates the content and the personality of Zwanski Bot.
+
+You can learn more about the team and their stories on our [website](^1^).
+
+## See Zwanski Bot in action
+
+Instead of screenshots, we have prepared a short video that demonstrates how Zwanski Bot works and how it can help you with your daily needs. Watch the video below and see for yourself how Zwanski Bot can make your life easier and more fun.
+
+[![Zwanski Bot video](https://i.imgur.com/video.png)](^2^)
 
 ## How to use Zwanski Bot
 
@@ -54,3 +66,8 @@ Subscribe to our newsletter to receive the latest updates and announcements:
 &copy; 2024 Zwanski Bot. All rights reserved.
 
 [Privacy Policy](https://www.resellers.mobi/privacy) | [Terms of Service](https://www.resellers.mobi/terms)
+
+Source: Conversation with Bing, 2/7/2024
+(1) Releases · zwanski01/zwanski_bot · GitHub. https://github.com/zwanski01/zwanski_bot/releases.
+(2) GitHub - zwanski01/zwanski_bot: Interact with zwanski bot. https://github.com/zwanski01/zwanski_bot.
+(3) zwanski_bot - GitHub. https://github.com/zwanski01/zwanski_bot/blob/main/README.md.
