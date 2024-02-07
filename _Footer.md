@@ -1,7 +1,7 @@
 ## Connect with Zwanski Bot
 
 [![Follow us on Twitter](https://img.shields.io/twitter/follow/YourTwitterHandle?style=social)](https://twitter.com/@zwanski_dz)
-[![Join our Discord community](https://img.shields.io/discord/YourDiscordServerID?label=Discord&logo=discord&style=social)](https://discord.gg/  976299652162920478)
+[![Join our Discord community](https://img.shields.io/discord/YourDiscordServerID?label=Discord&logo=discord&style=social)](https://discord.gg/[)](https://discord.com/invite/4mHpsf5a)
 
 ## Need Help?
 
