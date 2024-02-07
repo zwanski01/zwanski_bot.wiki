@@ -1,7 +1,7 @@
 ## Connect with Zwanski Bot
 
-[![Follow us on Twitter](https://img.shields.io/twitter/follow/YourTwitterHandle?style=social)](https://twitter.com/YourTwitterHandle)
-[![Join our Discord community](https://img.shields.io/discord/YourDiscordServerID?label=Discord&logo=discord&style=social)](https://discord.gg/YourDiscordInvite)
+[![Follow us on Twitter](https://img.shields.io/twitter/follow/YourTwitterHandle?style=social)](https://twitter.com/@zwanski_dz)
+[![Join our Discord community](https://img.shields.io/discord/YourDiscordServerID?label=Discord&logo=discord&style=social)](https://discord.gg/  976299652162920478 )
 
 ## Need Help?
 
@@ -18,6 +18,6 @@ Subscribe to our newsletter to receive the latest updates and announcements:
 
 ---
 
-&copy; 2023 Zwanski Bot. All rights reserved.
+&copy; 2024 Zwanski Bot. All rights reserved.
 
 [Privacy Policy](https://www.resellers.mobi/privacy) | [Terms of Service](https://www.resellers.mobi/terms)
